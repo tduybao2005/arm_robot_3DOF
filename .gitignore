@@ -1,0 +1,6 @@
+# Khong dua len repo: file nen, tai lieu, file tam
+*.zip
+*.pdf
+*.webp
+~$*
+__pycache__/
