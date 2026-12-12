@@ -38,20 +38,15 @@
 
 > Màu trong ảnh được tô lại để dễ phân biệt: cam là chi tiết kết cấu, xanh và xám sáng là gripper, đen là động cơ và hộp điện.
 
-## Kích thước động học
+## Bảng DH (gripper mới)
 
-<div align="center">
-  <img src="docs/images/kich-thuoc.png" width="640" alt="Kích thước động học, bản gripper mới">
-</div>
+| i | a (mm) | alpha (độ) | d (mm) | theta (độ) |
+|---|---|---|---|---|
+| 1 | 0 | 90 | 169.5 | 0 |
+| 2 | 140 | 0 | 0 | 90 |
+| 3 | 181.499 | 0 | 0 | -105.4 |
 
-| Đại lượng | Giá trị (mm) | Ý nghĩa |
-|---|---|---|
-| d₁ | 169.5 | Đáy đế → trục vai (J2) |
-| a₂ | 140 | Vai → khuỷu (J2 → J3) |
-| a₃ | 140 | Khuỷu → chốt cổ tay |
-| TCP (gripper mới) | 35 ngang, 48 xuống | Chốt cổ tay → điểm kẹp |
-
-Cơ cấu hình bình hành giữ gripper **luôn thẳng đứng** ở mọi tư thế, nên độ lệch TCP không xoay theo cẳng tay.
+Giá trị theta ứng với tư thế trong file CAD.
 
 ## Linh kiện chính
 
